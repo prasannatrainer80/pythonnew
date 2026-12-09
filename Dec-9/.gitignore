@@ -1,0 +1,14 @@
+# API keys and secrets
+Keys.txt
+*.env
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
